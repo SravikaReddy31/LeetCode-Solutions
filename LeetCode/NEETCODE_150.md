@@ -13,7 +13,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Contains Duplicate
 - [x] [Valid Anagram](./Java/Easy/242. Valid Anagram/)
 - [x] [Two Sum](./Java/Easy/1. Two Sum/)
-- [x] [Group Anagrams](./Java/Medium/49. Group Anagrams/)
+- [x] [Group Anagrams](./Java/Medium/Group Anagrams/)
 - [ ] Top K Frequent Elements
 - [x] [Product of Array Except Self](./Java/Medium/238. Product of Array Except Self/)
 - [ ] Valid Sudoku

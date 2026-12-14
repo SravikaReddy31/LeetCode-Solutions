@@ -231,7 +231,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 PHASE  4  –  HASHING  /  ADVANCED  STRIN
 - [x] [Valid Anagram](./Java/Easy/242. Valid Anagram/)
-- [x] [Group Anagrams](./Java/Medium/49. Group Anagrams/)
+- [x] [Group Anagrams](./Java/Medium/Group Anagrams/)
 - [ ] First Unique Character
 - [ ] Longest Palindrome
 - [ ] Sort Characters by Frequency
