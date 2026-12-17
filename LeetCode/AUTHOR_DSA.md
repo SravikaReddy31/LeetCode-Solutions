@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 32 / 238 (13.4%)
+- **Completed:** 33 / 238 (13.9%)
 
 ---
 
@@ -89,7 +89,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.4: FREQUENCYLIKE PROBLEMS Cont
 - [ ] Contains Duplicate
-- [ ] Single Number
+- [x] [Single Number](./Java/Easy/136. Single Number/)
 - [ ] Single Element in a Sorted Array
 - [ ] Majority Element
 - [ ] Majority Element II
