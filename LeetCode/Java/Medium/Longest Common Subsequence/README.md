@@ -1,6 +1,6 @@
 # 📝 Longest Common Subsequence (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-common-subsequence/solutions/8464478/java-sliding-window-from-both-ends-on-so-puzh/)
+🔗 [Problem Link](https://leetcode.com/problems/longest-common-subsequence)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
